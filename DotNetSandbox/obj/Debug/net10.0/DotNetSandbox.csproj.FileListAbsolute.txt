@@ -1,0 +1,15 @@
+/workspaces/C-Sharp-Template/DotNetSandbox/bin/Debug/net10.0/DotNetSandbox
+/workspaces/C-Sharp-Template/DotNetSandbox/bin/Debug/net10.0/DotNetSandbox.deps.json
+/workspaces/C-Sharp-Template/DotNetSandbox/bin/Debug/net10.0/DotNetSandbox.runtimeconfig.json
+/workspaces/C-Sharp-Template/DotNetSandbox/bin/Debug/net10.0/DotNetSandbox.dll
+/workspaces/C-Sharp-Template/DotNetSandbox/bin/Debug/net10.0/DotNetSandbox.pdb
+/workspaces/C-Sharp-Template/DotNetSandbox/obj/Debug/net10.0/DotNetSandbox.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/C-Sharp-Template/DotNetSandbox/obj/Debug/net10.0/DotNetSandbox.AssemblyInfoInputs.cache
+/workspaces/C-Sharp-Template/DotNetSandbox/obj/Debug/net10.0/DotNetSandbox.AssemblyInfo.cs
+/workspaces/C-Sharp-Template/DotNetSandbox/obj/Debug/net10.0/DotNetSandbox.csproj.CoreCompileInputs.cache
+/workspaces/C-Sharp-Template/DotNetSandbox/obj/Debug/net10.0/DotNetSandbox.sourcelink.json
+/workspaces/C-Sharp-Template/DotNetSandbox/obj/Debug/net10.0/DotNetSandbox.dll
+/workspaces/C-Sharp-Template/DotNetSandbox/obj/Debug/net10.0/refint/DotNetSandbox.dll
+/workspaces/C-Sharp-Template/DotNetSandbox/obj/Debug/net10.0/DotNetSandbox.pdb
+/workspaces/C-Sharp-Template/DotNetSandbox/obj/Debug/net10.0/DotNetSandbox.genruntimeconfig.cache
+/workspaces/C-Sharp-Template/DotNetSandbox/obj/Debug/net10.0/ref/DotNetSandbox.dll
