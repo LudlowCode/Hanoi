@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/workspaces/C-Sharp-Template/DotNetSandbox/DotNetSandbox.csproj",
+      "projectUniqueName": "/workspaces/Hanoi/DotNetSandbox/DotNetSandbox.csproj",
       "projectName": "DotNetSandbox",
-      "projectPath": "/workspaces/C-Sharp-Template/DotNetSandbox/DotNetSandbox.csproj",
+      "projectPath": "/workspaces/Hanoi/DotNetSandbox/DotNetSandbox.csproj",
       "packagesPath": "/home/codespace/.nuget/packages/",
-      "outputPath": "/workspaces/C-Sharp-Template/DotNetSandbox/obj/",
+      "outputPath": "/workspaces/Hanoi/DotNetSandbox/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/home/codespace/.nuget/NuGet/NuGet.Config"

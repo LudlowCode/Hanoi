@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "esBs65fN/SQ=",
+  "dgSpecHash": "qOjfkPjJNio=",
   "success": true,
-  "projectFilePath": "/workspaces/C-Sharp-Template/DotNetSandbox/DotNetSandbox.csproj",
+  "projectFilePath": "/workspaces/Hanoi/DotNetSandbox/DotNetSandbox.csproj",
   "expectedPackageFiles": [],
   "logs": []
 }

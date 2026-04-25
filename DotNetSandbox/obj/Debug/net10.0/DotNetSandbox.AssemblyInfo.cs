@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DotNetSandbox")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+57acb7a674bc0d24378d6431acc77de41f1a8511")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+db19091ea4cb39dcf3858825ef76e7ab4fd50275")]
 [assembly: System.Reflection.AssemblyProductAttribute("DotNetSandbox")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DotNetSandbox")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
